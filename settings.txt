@@ -1,0 +1,148 @@
+{
+	// Основные настройки редактора
+	"files.autoSave": "afterDelay",
+	"editor.accessibilitySupport": "off",
+	"workbench.colorTheme": "Darcula",
+	"workbench.iconTheme": "material-icon-theme",
+	"editor.tabSize": 2,
+	"editor.detectIndentation": false, // отключает автоматическое определение табуляции (теперь всегда 2)
+	"workbench.startupEditor": "none", // отключение приветственного экрана
+	"workbench.tips.enabled": false, // отключение приветственных клавиш
+	"editor.folding": false, // убираем сворачивание кода
+	"editor.insertSpaces": false, // отключаем вставку пробелами (пользуемся табами)
+	"editor.smoothScrolling": true,
+	"editor.minimap.enabled": false,
+	"editor.suggestSelection": "first", // подсказки ставим первыми в списке
+	"editor.multiCursorModifier": "ctrlCmd", // работа мультикурсора через клавишу ctrl
+	"editor.linkedEditing": true, // автопереименование тега
+	"window.commandCenter": false, // убирает верхний команд центр
+	"workbench.secondarySideBar.defaultVisibility": "hidden", // скрываем рекомендуемое в магазине
+
+	// Настройки переноса слов
+	"editor.wordWrap": "bounded",
+	"editor.wrappingIndent": "same",
+	"editor.wordWrapColumn": 80,
+
+	// Прокрутка за пределы последней строки
+	"editor.scrollBeyondLastLine": true,
+
+	// Автоматическое закрытие тегов
+	"html.autoClosingTags": true,
+	"javascript.autoClosingTags": true,
+	"typescript.autoClosingTags": true,
+
+	// Внешний вид
+	"editor.scrollbar.horizontal": "hidden", // скрытие горизонтального скрола
+	"editor.overviewRulerBorder": false, // убирает рамку в скроле
+	"editor.hideCursorInOverviewRuler": true, // убирает индикатор отметки курсора в скроле
+	"window.density.editorTabHeight": "compact", // делаем блок с иконками и названиями сверху компактнее
+	"editor.padding.top": 16, // отступ сверху
+	"editor.renderLineHighlight": "gutter", // убирает подсвечивание целой строки
+	"editor.guides.bracketPairs": "active", // подсвечивание скобок
+	"editor.stickyScroll.enabled": false, // отключаем повтор кода при скроле
+	"editor.matchBrackets": "never", // отключаем подсвечивание скобок при наведении
+	"editor.guides.indentation": false, // убираем направляющие линии отступов в коде
+	"editor.renderWhitespace": "none", // убираем направляющие точки отступов в коде
+
+	// отключаем иконки сверху
+	"workbench.layoutControl.enabled": false,
+	"workbench.editor.editorActionsLocation": "hidden",
+
+	// Настройки курсора
+	"editor.cursorBlinking": "expand",
+	"editor.cursorStyle": "line-thin",
+	"editor.cursorSmoothCaretAnimation": "on",
+
+	// Настройки шрифта
+	"editor.fontFamily": "JetBrains Mono",
+	"editor.fontSize": 14,
+	"editor.lineHeight": 28.5, // интервал высоты строки
+
+	// Настройки терминала
+	"terminal.integrated.fontSize": 13,
+	"terminal.integrated.cursorStyle": "line",
+	"terminal.integrated.cursorStyleInactive": "line",
+	"terminal.integrated.cursorBlinking": "blink",
+	"terminal.integrated.smoothScrolling": true,
+	"terminal.integrated.lineHeight": 1.2,
+	"terminal.integrated.defaultProfile.windows": "Git Bash",
+
+	// Для корректной работы CSCheked
+	"cSpell.language": "en,ru",
+	"cSpell.enabled": true,
+	"cSpell.enableFiletypes": [
+		"blade",
+		"jsx",
+		"tsx",
+		"ts",
+		"js",
+		"scss",
+		"sass",
+		"vue"
+	],
+
+	// Настройки форматирования (prettier)
+	"prettier.semi": false,
+	"prettier.useTabs": true,
+	"editor.formatOnSave": true,
+	"prettier.singleQuote": false,
+	"prettier.jsxSingleQuote": true,
+	"editor.codeActionsOnSave": {
+		"source.organizeImports": "explicit"
+	},
+	"prettier.arrowParens": "avoid",
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.inlineSuggest.enabled": true,
+
+	// Настройки Emmet
+	"emmet.includeLanguages": {
+		"blade": "html",
+		"javascript": "javascriptreact",
+		"typescript": "typescriptreact"
+	},
+	"emmet.triggerExpansionOnTab": true,
+
+	// Отключаем ненужные хлебные крошки
+	"breadcrumbs.icons": false,
+	"breadcrumbs.showKeys": false,
+	"breadcrumbs.showFiles": false,
+	"breadcrumbs.symbolPath": "off",
+	"breadcrumbs.showArrays": false,
+	"breadcrumbs.showBooleans": false,
+	"breadcrumbs.showClasses": false,
+	"breadcrumbs.showConstants": false,
+	"breadcrumbs.showConstructors": false,
+	"breadcrumbs.showEnumMembers": false,
+	"breadcrumbs.showEvents": false,
+	"breadcrumbs.showFields": false,
+	"breadcrumbs.showEnums": false,
+	"breadcrumbs.showFunctions": false,
+	"breadcrumbs.showInterfaces": false,
+	"breadcrumbs.showMethods": false,
+	"breadcrumbs.showModules": false,
+	"breadcrumbs.showNamespaces": false,
+	"breadcrumbs.showNull": false,
+	"breadcrumbs.showNumbers": false,
+	"breadcrumbs.showObjects": false,
+	"breadcrumbs.showOperators": false,
+	"breadcrumbs.showPackages": false,
+	"breadcrumbs.showProperties": false,
+	"breadcrumbs.showStrings": false,
+	"breadcrumbs.showStructs": false,
+	"breadcrumbs.showTypeParameters": false,
+	"breadcrumbs.showVariables": false,
+
+	// Настройки для JS и TS
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"typescript.preferences.quoteStyle": "single",
+	"javascript.preferences.quoteStyle": "single",
+	"js/ts.implicitProjectConfig.experimentalDecorators": true,
+
+	// Прочие настройки
+	"editor.gotoLocation.multipleDefinitions": "goto", // для быстрого перехода во внутрь опшиона
+
+	// Фикс бага "json ошибка"
+	"http.proxySupport": "fallback"
+	///////////////////////
+}
